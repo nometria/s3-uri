@@ -1,0 +1,33 @@
+{
+  "name": "s3-uri",
+  "version": "0.1.0",
+  "description": "Validate and convert s3:// URIs to safe HTTPS URLs (and back).",
+  "type": "module",
+  "license": "MIT",
+  "main": "index.js",
+  "bin": {
+    "s3-uri": "cli.js"
+  },
+  "exports": {
+    ".": "./index.js"
+  },
+  "repository": "github:nometria/s3-uri",
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "s3",
+    "aws",
+    "uri",
+    "url",
+    "presigned"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "index.js",
+    "cli.js",
+    "README.md"
+  ]
+}
